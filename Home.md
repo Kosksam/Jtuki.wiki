@@ -1,6 +1,5 @@
 # Jtuki
  # NGINX-palvelin 
-![My Remote Image]https://github.com/NikoKoskinen/jarjestelmatuki/raw/main/nginx3.png/my-remote-image.jpg?dl=0)
 
 Web-palveluita ja niiden kuormituksen tasausta verkon järjestelmään listättiin NGINX-palvelin. Se toimii sekä web-palvelimena että välityspalvelimena (reverse proxy) kahteen muuhun www-palvelimeen.
 
