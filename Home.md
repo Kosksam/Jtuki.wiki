@@ -1,7 +1,7 @@
 # Jtuki
  # NGINX-palvelin 
 
-![](C:\Users\KoskiSami\Desktop\nginx3.png)
+![Alt text](/posts/path/to/nginx3.png "www-palvelin")
 Web-palveluita ja niiden kuormituksen tasausta verkon järjestelmään listättiin NGINX-palvelin. Se toimii sekä web-palvelimena että välityspalvelimena (reverse proxy) kahteen muuhun www-palvelimeen.
 
 
