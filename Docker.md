@@ -13,35 +13,18 @@ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o 
 
 echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/ubuntu jammy stable" | sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
 
-$ cat /etc/apt/sources.list.d/docker.list
-deb [arch=amd64 signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/ubuntu jammy stable
-
-$ sudo apt update
-Hit:1 http://security.ubuntu.com/ubuntu jammy-security InRelease
-Get:2 https://download.docker.com/linux/ubuntu jammy InRelease [48.9 kB]
-Get:3 https://download.docker.com/linux/ubuntu jammy/stable amd64 Packages [7,756 B]
-Hit:4 http://archive.ubuntu.com/ubuntu jammy InRelease
-Ign:5 http://packages.linuxmint.com vanessa InRelease
-Hit:6 http://archive.ubuntu.com/ubuntu jammy-updates InRelease
-Hit:7 http://packages.linuxmint.com vanessa Release
-Hit:8 http://archive.ubuntu.com/ubuntu jammy-backports InRelease
-Fetched 56.6 kB in 1s (112 kB/s)
-Reading package lists... Done
-Building dependency tree... Done
-Reading state information... Done
-
+cat /etc/apt/sources.list.d/docker.list
 sudo apt update
 sudo apt install docker-ce docker-ce-cli containerd.io docker-compose-plugin
-
+ # luodaan käyttäjä ja ryhmä
 sudo usermod -aG docker $USER
 newgrp docker
-
-$ docker version
-
-$ docker run --rm -it  --name test alpine:latest /bin/sh
-
-/ # cat /etc/os-release
-/ # exit
+ # tarkistetaan docker versio
+docker version
+ # Testataan dockkerin kontit
+docker run --rm -it  --name test alpine:latest /bin/sh
+cat /etc/os-release
+exit
 
 
 
