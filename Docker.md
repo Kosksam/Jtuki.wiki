@@ -37,5 +37,5 @@ Tärkeimmät komennot löytyvät seuraavasta kuvasta![Docker](https://raw.github
 Trillium Notes -palvelinta käytetään docker-kontin kautta. Trillium käyttää porttia '8080' , joka on jo Tomcat-plavelimen käytössä. Portti uudelleen ohjataa porttiin '9000'. 
 
 ### Asennus 
-Trillium Notes -palvelimen image asennetaaan komennolla \'docker pull zadam/trilium'.
-Siitä luodaan kontti komennolla \docker run - p 9000:8080 trillium 
+Trillium Notes -palvelimen image asennetaaan komennolla 'docker pull zadam/trilium'.
+Siitä luodaan kontti komennolla docker run - p 9000:8080 trillium 
