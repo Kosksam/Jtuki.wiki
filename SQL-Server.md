@@ -16,6 +16,6 @@ SQL Server -palveluita varten luotiin AD ;n hakemistopalveluun seuraavat käytt�
 * SQL Reporting Service
 * SQL Server Service
 
-Named Pipes otettiin käyttöön. Koneelle Määriteltiin kiinteä IP-osoite 192.168.192.55. Palvelin käyttää TCP-oletusporttia '1433' ja palomuuriin lisättiin sisääntulevan liikenteen sääntö 'SQL Server', joka salliin liikenteen kaikista lähiverkon '192.168.192.0/24' osoitteista. 
+Named Pipes otettiin käyttöön. Koneelle Määriteltiin kiinteä IP-osoite 192.168.192.55. Palvelin käyttää TCP-oletusporttia '1433' ja palomuuriin lisättiin sisääntulevan liikenteen sääntö 'SQL Server', joka salliin liikenteen kaikista lähiverkon ' 192.168.192.0/24 ' osoitteista. 
 
 Palvelimen uudelleenasennus voidaan tehdä [Konfiguraation tiedoston avulla.](https://github.com/Kosksam/Jtuki/commit/7b835d3c1523853f1101bad12fe1b41fcc2d5332)
